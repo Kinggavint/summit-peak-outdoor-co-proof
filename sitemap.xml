@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.invalid/index.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://example.invalid/guided-trips.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://example.invalid/gear-rentals.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://example.invalid/about.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://example.invalid/contact.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinggavint.github.io/summit-peak-outdoor-co-proof/index.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://kinggavint.github.io/summit-peak-outdoor-co-proof/about.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinggavint.github.io/summit-peak-outdoor-co-proof/guided-trips.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinggavint.github.io/summit-peak-outdoor-co-proof/gear-rentals.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinggavint.github.io/summit-peak-outdoor-co-proof/wilderness-education.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinggavint.github.io/summit-peak-outdoor-co-proof/gift-cards.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinggavint.github.io/summit-peak-outdoor-co-proof/safety-faq.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinggavint.github.io/summit-peak-outdoor-co-proof/contact.html</loc><lastmod>2026-08-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
